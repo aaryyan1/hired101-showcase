@@ -55,7 +55,7 @@ scraping, and it never submits an application or sends an email without your say
 
 ## Website
 
-Home page and privacy policy: https://aaryyan1.github.io/hired101/
+Home page and privacy policy: https://aaryyan1.github.io/hired101-showcase/
 
 ---
 
