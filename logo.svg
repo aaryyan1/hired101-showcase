@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Hired101">
+  <defs>
+    <radialGradient id="planet" cx="38%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#fff1c9"/>
+      <stop offset=".45" stop-color="#e3b456"/>
+      <stop offset="1" stop-color="#9c7426"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e3b456" stop-opacity=".25"/>
+      <stop offset=".6" stop-color="#ffd98a"/>
+      <stop offset="1" stop-color="#fff3d6"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e3b456"/>
+      <stop offset="1" stop-color="#e3b456" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="tile"><rect x="2" y="2" width="96" height="96" rx="24"/></clipPath>
+  </defs>
+
+  <!-- tile -->
+  <rect x="2" y="2" width="96" height="96" rx="24" fill="#0b0b0d"/>
+
+  <g clip-path="url(#tile)">
+    <!-- stars -->
+    <g fill="#fff3d6">
+      <circle cx="78" cy="16" r="1.1" opacity=".9"/>
+      <circle cx="16" cy="40" r=".8" opacity=".7"/>
+      <circle cx="86" cy="52" r=".7" opacity=".5"/>
+      <circle cx="13" cy="62" r=".7" opacity=".5"/>
+      <path d="M24 14 l1.1 2.9 2.9 1.1 -2.9 1.1 -1.1 2.9 -1.1 -2.9 -2.9 -1.1 2.9 -1.1z" fill="#ffd98a"/>
+    </g>
+
+    <!-- shoulders: the candidate -->
+    <path d="M20 100 V90 C20 72 33 63 50 63 C67 63 80 72 80 90 V100Z" fill="url(#body)" opacity=".22"/>
+    <path d="M20 100 V90 C20 72 33 63 50 63 C67 63 80 72 80 90 V100" fill="none" stroke="#e3b456" stroke-width="2.4" stroke-linecap="round"/>
+
+    <!-- orbit (back half), planet head, orbit (front half) -->
+    <g transform="translate(50 40) rotate(-18)">
+      <ellipse rx="30" ry="9" fill="none" stroke="url(#ring)" stroke-width="2" opacity=".55"/>
+    </g>
+    <circle cx="50" cy="40" r="15" fill="url(#planet)"/>
+    <g transform="translate(50 40) rotate(-18)">
+      <path d="M-30 0 A30 9 0 0 0 30 0" fill="none" stroke="url(#ring)" stroke-width="2.4" stroke-linecap="round"/>
+      <!-- satellite: the offer landing -->
+      <circle cx="30" cy="0" r="3.4" fill="#fff3d6"/>
+      <circle cx="30" cy="0" r="6.5" fill="#ffd98a" opacity=".18"/>
+    </g>
+  </g>
+
+  <!-- hairline -->
+  <rect x="2.5" y="2.5" width="95" height="95" rx="23.5" fill="none" stroke="#e3b456" stroke-opacity=".35"/>
+</svg>

@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.svg" alt="Hired101 logo" width="112" /></p>
+
 # Hired101: job hunt autopilot
 
 > **Showcase only.** This repository presents Hired101, a project I designed and built.
